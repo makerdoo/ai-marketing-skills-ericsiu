@@ -12,6 +12,8 @@ Most AI-generated content dies on the timeline because it *reads* like AI. This 
 4. Rewrites any sections that trigger AI patterns
 5. Outputs a post ready to paste into X
 
+Optional: if you have an Xquik API key, collect a small public X source packet before drafting. Use it to capture audience language, objections, and hook angles without mixing it with private business metrics.
+
 ## The Humanizer
 
 The real value here. 24 specific patterns that reveal AI-generated text:
