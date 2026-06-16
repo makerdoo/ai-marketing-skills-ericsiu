@@ -100,6 +100,18 @@ Pull from real data whenever possible:
 
 Never fabricate metrics. Use real numbers or don't use numbers.
 
+### Optional Public X Source Packet
+
+If `XQUIK_API_KEY` is available, gather public X posts for the topic before drafting:
+
+```bash
+curl -sS 'https://xquik.com/api/v1/x/tweets/search?q=your%20topic&limit=20' \
+  -H "X-API-Key: $XQUIK_API_KEY" \
+  > source-packet.json
+```
+
+Use the packet to find audience language, objections, repeated questions, and hook angles. Keep public-source notes separate from business metrics. Do not copy raw posts into the final draft unless the user explicitly asks for quoted source material.
+
 ---
 
 ## Analytics Feedback Loop
